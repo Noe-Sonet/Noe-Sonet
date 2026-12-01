@@ -24,5 +24,5 @@ Le code des projets de stage appartient à l'entreprise, donc les dépôts sont 
 
 ## Me contacter
 
-- 🌐 Portfolio : PORTFOLIO_URL
+- 🌐 Portfolio : [noe-sonet.github.io](https://noe-sonet.github.io/)
 - ✉️ noe.sonet@edu.univ-fcomte.fr
